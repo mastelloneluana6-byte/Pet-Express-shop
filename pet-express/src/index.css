@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+  
+  --color-bg: #fdfbf7;
+  --color-text: #1b4344;
+  --color-text-light: #3e6a6b;
+  
+  --color-lime: #e1f3a2;
+  --color-pink: #ee5ab2;
+  --color-pink-hover: #d5499d;
+  --color-blue: #b6e6eb;
+  --color-light-pink: #fbcdeb;
+  --color-light-lime: #d7f3a9;
+  
+  --shadow-sm: 0 4px 12px rgba(27, 67, 68, 0.05);
+  --shadow-md: 0 8px 24px rgba(27, 67, 68, 0.08);
+  
+  --border-radius-sm: 12px;
+  --border-radius-md: 24px;
+  --border-radius-lg: 40px;
+  --border-radius-pill: 50px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-heading);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
